@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #image{
+        align-items: center;
+        margin: 10px;
+        width: 50px;
+        height: 50px;
+    }
+</style>
+<body>
+    <button id="button" onclick="show()">click me</button>
+    <br>
+    <button id="button" onclick="change()">change text of the paragraph</button>
+    <p id="text">hello how are you</p>
+    <br>
+    <button id="button" onclick="color()">click here to change color</button>
+    <br>
+    <color id="clr">change the background color</color>
+    <br>
+    <button id="button" onclick="hide()">click to hide</button>
+    <br>
+    <hide id="hidepara">hide the paragraph</hide>
+    <br>
+
+    <button id="button" onclick="img()">hide these</button>
+    <img id="image" src="Sneha.jpeg" alt="">
+    <br>
+    <button id="btn" onclick="messege()">show messege</button>
+    <br>
+    <input id ="text" onchange="change()">
+    <p id="hello">heyyyyyy</p>
+    <h id ="changecolor" onmouseover="colour()">hyyyyyyyy</h>
+    <h1 id ="changeclr" onmouseout="colourr()">hyyyyyyyy</h1>
+    <input type="text" id="fcs" onfocus="focus()">
+</body>
+<script>
+    function show(){
+        alert("hello")
+    }
+    function change(){
+    document.getElementById("text").innerText="change the text";
+    }
+    function color(){
+        document.getElementById("clr").style.backgroundColor="lavender";
+    }
+    function hide(){
+        document.getElementById("hidepara").style.display="none";
+    }
+    function img(){
+        document.getElementById("image").style.display="none";
+    }
+    function messege(){
+       document.getElementById("btn").innerText="hello world";
+    }
+    function change(){
+        document.getElementById("hello").innerText="changed";
+    }
+    function colour(){
+        document.getElementById("changecolor").style.color="red";
+    }
+    function colourr(){
+        document.getElementById("changeclr").style.color="blue";
+    }
+    function focus(){
+        document.getElementById("fcs").style.borderColor="green";
+    }
+</script>
+</html>
